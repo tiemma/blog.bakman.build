@@ -379,10 +379,4 @@ If you enjoyed this, I write about math problems I remember from day to day, one
 Code for the simulations done for this article can be found here: [https://github.com/tiemma/unravelling-mathematical-threesomes](https://github.com/tiemma/unravelling-mathematical-threesomes) and a summary of mathematical symbols used in this article can be found here: [https://en.wikipedia.org/wiki/Glossary_of_mathematical_symbols](https://en.wikipedia.org/wiki/Glossary_of_mathematical_symbols )
 
 
-<style>
-img {
-    min-height: unset !important;
-    width: unset !important;
-}
-</style>
 

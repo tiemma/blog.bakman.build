@@ -98,7 +98,7 @@ purchases in advance, how can we know when to do this?
 **Technical Summary**: It is a lot harder to define as we have no baseline. The number of purchases made by users is
 random and not bounded. All we know is it peaks and drops around certain times of the day.
 
-![User behaviour chart with prediction intervals](/images/non_static_threshold.png)
+![User behaviour chart with prediction intervals](/images/non_static_threshold.webp)
 > We need to automatically manage the thresholds to predict changes in user behaviour
 
 

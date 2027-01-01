@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    {% seo %}
+    {% assign version = site.time | date: '%s' %}
+    <link rel="preload" href="{{ '/assets/fonts/hanken-grotesk-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ '/assets/css/tokens.css' | relative_url }}?v={{ version }}">
+    <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ version }}">
+    <link rel="icon" type="image/png" href="{{ '/images/icon.png' | relative_url }}">
+    {% if content contains '\(' or content contains '\[' %}
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+    {% endif %}
+</head>
+<body>
+<div class="page">
+    <header class="header">
+        <a href="{{ '/' | relative_url }}" aria-label="All writing">
+            <img class="portrait" src="{{ '/images/machiavelli.jpg' | relative_url }}" alt="" width="176" height="176">
+            <img src="{{ '/images/logo.png' | relative_url }}" alt="" width="404" height="404">
+        </a>
+        <nav aria-label="Main">
+            <a href="{{ '/' | relative_url }}">Writing</a>
+            <a href="https://bakman.build">Portfolio</a>
+            <a href="https://github.com/{{ site.repository }}">GitHub</a>
+        </nav>
+    </header>
+    {{ content }}
+</div>
+</body>
+</html>
