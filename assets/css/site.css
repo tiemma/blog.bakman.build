@@ -108,6 +108,91 @@ a:where(main [href^='http']:not(:has(img)))::after {
   text-decoration-color: transparent;
 }
 
+.name {
+  --loop: 9s;
+  --bak-shift: -4.97em;
+  --man-shift: 0.27em;
+
+  white-space: nowrap;
+}
+
+.name .man,
+.name .bak,
+.name .hop {
+  display: inline-block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .name .spare {
+    animation: spare var(--loop) infinite;
+  }
+
+  .name .bak {
+    --shift: var(--bak-shift);
+  }
+
+  .name .man {
+    --shift: var(--man-shift);
+  }
+
+  .name .bak,
+  .name .man {
+    animation: join var(--loop) var(--ease-out) infinite;
+  }
+
+  .name .hop {
+    animation: hop var(--loop) var(--ease-out) infinite;
+  }
+
+  .name:hover * {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes spare {
+  0%,
+  40%,
+  90%,
+  100% {
+    opacity: 1;
+  }
+
+  43%,
+  86% {
+    opacity: 0;
+  }
+}
+
+@keyframes join {
+  0%,
+  40%,
+  90%,
+  100% {
+    transform: none;
+  }
+
+  47%,
+  83% {
+    transform: translateX(var(--shift));
+  }
+}
+
+@keyframes hop {
+  0%,
+  40%,
+  47%,
+  83%,
+  90%,
+  100% {
+    transform: none;
+  }
+
+  42%,
+  85% {
+    transform: translateY(-1em);
+  }
+}
+
 .listing h2 {
   margin-top: var(--gap);
 }
