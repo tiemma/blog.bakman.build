@@ -45,7 +45,7 @@ do not engage in the game of politics by their own doing.
 As Naval would describe it, it is a zero-sum game. A zero-sum game is one in which no wealth is created or destroyed. [\[2\]](https://cs.stanford.edu/people/eroberts/courses/soco/projects/1998-99/game-theory/zero.html#:~:text=A%20zero%2Dsum%20game%20is,perfect%20information%20and%20those%20without.)
 > Politics, academia and social status are all zero-sum games. Positive-sum games create positive people.
 
-[![](../images/@naval_769905439223918593_tweetcapture.png)](https://twitter.com/naval/status/769905439223918593?lang=en)
+[![Tweet by Naval](../images/@naval_769905439223918593_tweetcapture.png)](https://twitter.com/naval/status/769905439223918593?lang=en)
 
 Despite being a zero-sum game, politics will always exist in any gathering of two or more people. This is true for relationships, gatherings, countries and the far bigger global landscape.
 Group decisions will always be political, the absence of it does not promote its irrelevance.
