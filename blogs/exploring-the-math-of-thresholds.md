@@ -126,8 +126,8 @@ the 100th percentile which is p100. This is because the distribution is symmetri
 Some distributions can be skewed/non-uniform, exponential etc and percentiles provide a way to assess the data within these 
 distributions.
 
-[![Median of a distribution is the 50th percentile](https://www.timescale.com/blog/content/images/2021/09/Graph-5.jpg)](https://www.timescale.com/blog/how-percentile-approximation-works-and-why-its-more-useful-than-averages/)
-> Source: [How Percentile Approximation Works (and Why It’s More Useful Than Averages)
+![Chart of a skewed distribution. A line marks the median, the 50th percentile, with half of the values on each side of it](/images/median_p50.svg)
+> Read more: [How Percentile Approximation Works (and Why It’s More Useful Than Averages)
 ](https://www.timescale.com/blog/how-percentile-approximation-works-and-why-its-more-useful-than-averages/)
 
 
